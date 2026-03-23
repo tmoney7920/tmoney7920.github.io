@@ -1,0 +1,123 @@
+body {
+    background-color: #0f0f1a;   /* dark night sky */
+    color: white;
+    font-family: "Orbitron", sans-serif;
+    margin: 0;
+}
+
+/* Headers with neon glow */
+h1 {
+    color: #00f7ff;
+    font-weight: bold;
+    text-shadow: 0 0 8px #00f7ff,
+                 0 0 15px #ff00ff;
+}
+
+h2 {
+    color: #ff00ff;
+    text-shadow: 0 0 5px #ff00ff,
+                 0 0 10px #00f7ff;
+}
+
+.navbar {
+    background-color: #1a1a2e;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.8rem;
+    color: #ff00ff !important;
+    text-shadow: 0 0 5px #ff00ff;
+}
+
+.nav-link {
+    color: #00f7ff !important;
+    transition: color 0.3s;
+    text-shadow: 0 0 3px #00f7ff;
+}
+
+.nav-link:hover {
+    color: #ff00ff !important;
+    text-shadow: 0 0 10px #ff00ff;
+}
+
+.btn {
+    border-radius: 25px;
+    padding: 8px 20px;
+    transition: opacity 0.3s, box-shadow 0.3s;
+}
+
+.btn-primary {
+    background-color: #ff00ff;
+    border: none;
+    color: white;
+    box-shadow: 0 0 10px #ff00ff;
+}
+
+.btn-success {
+    background-color: #00f7ff;
+    border: none;
+    color: black;
+    box-shadow: 0 0 10px #00f7ff;
+}
+
+.btn:hover {
+    opacity: 0.85;
+    box-shadow: 0 0 20px #ff00ff, 0 0 20px #00f7ff;
+}
+
+.table {
+    background-color: #1a1a2e;
+    color: white;
+}
+
+.table th,
+.table td {
+    color: white !important;
+    border-color: #ff00ff !important;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #222;
+}
+
+.table th {
+    background-color: #333;
+}
+
+img {
+    border-radius: 15px;
+    box-shadow: 0 0 15px #ff00ff;
+}
+
+
+.carousel img {
+    border-radius: 20px;
+}
+
+a {
+    color: #00f7ff;
+    text-decoration: none;
+    transition: color 0.3s, text-shadow 0.3s;
+    text-shadow: 0 0 3px #00f7ff;
+}
+
+a:hover {
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff;
+}
+
+.neon-paragraph {
+    color: #00f7ff;
+    text-shadow: 0 0 5px #00f7ff,
+                 0 0 10px #ff00ff;
+    font-size: 1.4rem;
+}
+
+
+footer {
+    background-color: #111;
+    padding: 20px;
+    color: #888;
+    text-align: center;
+}
